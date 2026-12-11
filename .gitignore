@@ -1,0 +1,484 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments & Node
+.venv*/
+venv/
+ENV/
+env/
+node_modules/
+package.json
+package-lock.json
+
+# Submissions and backups (individual rater logs kept local)
+cef_zyz/eval/**/submissions/
+cef_zyz/eval/**/submissions_backup/
+**/submissions/
+
+
+# Logs (but not in results/)
+*.log
+
+# Archives (historical experiments)
+*_archive/
+hca_zyz/voxcpm2/phase1/_archive/
+
+# Launcher scripts (temporary, per-run)
+hca_zyz/voxcpm2/phase1/run_*.sh
+hca_zyz/voxcpm2/phase1/launch_*.sh
+!hca_zyz/voxcpm2/phase1/run_p1_4_v3_expanded.sh
+
+# Evaluation outputs (large audio files + symlinks)
+eval/outputs/
+vn_zyz/eval_8600_outputs/
+vn_zyz/speaker_lora/runs/
+*.wav
+*.mp3
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+/.cleanup_backups/
+*.tmp
+*.temp
+*.bak
+:memory:.ses
+.cache/
+
+# OS
+Thumbs.db
+
+# Regenerable P1-3 feature caches (kept locally; not versioned)
+hca_zyz/results/p1_3_matched_probe_v2/features/*.npz
+
+# Research outputs: raw shards, caches, checkpoints and historical pilots stay local/server-side.
+# Version only compact, canonical audits explicitly force-added for paper evidence.
+hca_zyz/results/**
+!hca_zyz/results/README.md
+!hca_zyz/results/archive/README.md
+!hca_zyz/results/current/
+!hca_zyz/results/current/**
+!hca_zyz/results/p0_1_v3/
+!hca_zyz/results/p0_1_v3/README.md
+!hca_zyz/results/p0_1_v3/probe_linear_position_matched.json
+!hca_zyz/results/p1_2_cross_layer/
+!hca_zyz/results/p1_2_cross_layer/README.md
+!hca_zyz/results/p1_2_full_swap_matched_pair_level_audit.json
+!hca_zyz/results/p1_2_l0_run_reconciliation.json
+!hca_zyz/results/p1_2_pair_level_audit.json
+!hca_zyz/results/p1_2_v7/
+!hca_zyz/results/p1_2_v7/README.md
+!hca_zyz/results/p1_2_v7/merged_summary.json
+!hca_zyz/results/p1_3_matched_probe_v2/
+!hca_zyz/results/p1_3_matched_probe_v2/probe_matched_robustness_summary.json
+!hca_zyz/results/p1_3_matched_probe_v3/
+!hca_zyz/results/p1_3_matched_probe_v3/p1_3_v3_matched_30speaker_probe_summary.json
+!hca_zyz/results/p1_4_position_matched_dyad_level_audit.json
+!hca_zyz/results/p1_4_v2_equal_norm/
+!hca_zyz/results/p1_4_v2_equal_norm/p1_4_v2_canonical_pair_level_audit.json
+!hca_zyz/results/p1_4_v3_expanded/
+!hca_zyz/results/p1_4_v3_expanded/p1_4_v3_canonical_pair_level_audit.json
+!hca_zyz/results/p1_4_v3_expanded/p1_4_v3_followup_cross_layer_wer_analysis.json
+!hca_zyz/results/p1_4_v3_camplus_subset/
+!hca_zyz/results/p1_4_v3_camplus_subset/subset_selection.json
+!hca_zyz/results/p1_4_v3_camplus_subset/full_replication_selection.json
+!hca_zyz/results/p1_4_v3_camplus_subset/p1_4_v3_camplus_full60dyad_compact_audit.json
+!hca_zyz/results/p1_4_v3_heldout_prototype/
+!hca_zyz/results/p1_4_v3_heldout_prototype/p1_4_v3_heldout_prototype_full60dyad_audit.json
+!hca_zyz/results/p1_5_v2_transfer/
+!hca_zyz/results/p1_5_v2_transfer/p1_5_v2_canonical_dyad_level_audit.json
+!hca_zyz/results/lora_component_ablation/
+!hca_zyz/results/lora_component_ablation/README.md
+!hca_zyz/results/lora_component_ablation/dit_only/
+!hca_zyz/results/lora_component_ablation/dit_only/component_ablation.json
+!hca_zyz/results/lora_component_ablation/ralm_dit/
+!hca_zyz/results/lora_component_ablation/ralm_dit/component_ablation.json
+!hca_zyz/results/lora_component_ablation/ralm_only/
+!hca_zyz/results/lora_component_ablation/ralm_only/component_ablation.json
+!hca_zyz/results/lora_component_ablation/tslm_only/
+!hca_zyz/results/lora_component_ablation/tslm_only/component_ablation.json
+!hca_zyz/results/dots_tts/
+!hca_zyz/results/dots_tts/factorial/
+!hca_zyz/results/dots_tts/factorial/dots_tts_canonical_dyad_level_audit.json
+!hca_zyz/results/dots_tts/probe/
+!hca_zyz/results/dots_tts/probe/dots_tts_probe_summary.json
+!hca_zyz/results/dots_tts/robustness/
+!hca_zyz/results/dots_tts/robustness/dots_tts_robustness_summary.json
+
+# Local datasets, model weights, generated media, and experiment workspaces.
+pretrained_models/
+voice_cloning_outputs/
+voice_design_audio/
+figures/**/*.pdf
+hca_zyz/data/*
+!hca_zyz/data/README.md
+!hca_zyz/data/matched_probe_causal_manifest_v2.jsonl
+!hca_zyz/data/p1_5_v2_transfer_manifest.jsonl
+!hca_zyz/data/p1_4_v3_expanded_factorial_manifest.jsonl
+!hca_zyz/data/p1_4_v3_camplus_24dyad_manifest.jsonl
+!hca_zyz/data/p1_4_v3_camplus_60dyad_manifest.jsonl
+!hca_zyz/data/p1_4_v3_heldout_enrollment_5utt.jsonl
+!hca_zyz/data/p1_4_v3_heldout_enrollment_5utt.metadata.json
+!hca_zyz/data/p1_4_v3_matched_30speaker_probe_manifest.jsonl
+!hca_zyz/data/p1_4_v3_matched_30speaker_probe_manifest.metadata.json
+ss_zyz/logs/
+ss_zyz/experiments/**/audio/
+ss_zyz/experiments/**/logs/
+ss_zyz/experiments/**/results/
+ss_zyz/results/**/audio/
+ss_zyz/results/**/*.pt
+ss_zyz/results/**/*.npz
+ss_zyz/results/**/servable/
+ss_zyz/results/**/servable_native/
+# ss_zyz experiment metrics are generated outputs; keep code and experiment notes only.
+ss_zyz/experiments/**/metrics/
+# Canonical verdict artifacts (do not re-add unrescored / continuation-mode JSONs).
+!ss_zyz/experiments/p2/metrics/p2_e1_corrected_analysis.json
+!ss_zyz/experiments/p3/metrics/p3_hca_replication_exact_mask.json
+!ss_zyz/experiments/p3/metrics/p3_continuous_vs_reset_rescored.json
+!ss_zyz/experiments/p3/metrics/p3_locdit_corrected_intervention.json
+!ss_zyz/experiments/p4/metrics/p4_prototype_geometry.json
+!ss_zyz/experiments/p4/metrics/p4_fixed_anchor_decision_stage0.json
+!ss_zyz/experiments/p4/metrics/p4_fixed_anchor_decision_stage1.json
+!ss_zyz/experiments/p4/metrics/p4_fixed_anchor_pilot_stage0.json
+!ss_zyz/experiments/p4/metrics/p4_fixed_anchor_pilot_stage1.json
+!ss_zyz/experiments/p4/metrics/p4_r0b_deployable_direction.json
+!ss_zyz/experiments/p4/metrics/p4_r0c_ref_kv_refresh.json
+!ss_zyz/experiments/p4/metrics/p4_r0_decision.json
+!ss_zyz/experiments/p4/metrics/p4_r1_decision.json
+!ss_zyz/experiments/p4/metrics/p4_r1a_analysis_l0.json
+!ss_zyz/experiments/p4/metrics/p4_r1a_analysis_l3.json
+!ss_zyz/experiments/p4/metrics/p4_r1a_norm_calibration_l0.json
+!ss_zyz/experiments/p4/metrics/p4_r1a_norm_calibration_l3.json
+!ss_zyz/experiments/p4/metrics/p4_r1b_analysis.json
+!ss_zyz/experiments/p4/metrics/p4_r1b_self_anchor.json
+ss_zyz/experiments/**/states/
+ss_zyz/results/**
+ss_zyz/experiments/p0/generation/
+ss_zyz/experiments/p0/seed_experiment/*.wav
+# P1 generated control audio (large; keep manifests and scripts only)
+ss_zyz/experiments/p1/provenance/controls/
+ss_zyz/experiments/p1/provenance/controls_v2_dev/*.wav
+ss_zyz/experiments/p1/provenance/controls_v2_test/*.wav
+ss_zyz/experiments/p1/provenance/controls_v2_1_early_late/*.wav
+# P1 annotation release asset (also large; distributed via GitHub Release)
+ss_zyz/experiments/p1/annotation_package/
+# P1 generated drift benchmark audio (large; keep manifests and scripts only)
+ss_zyz/experiments/p1/generation/
+# P1 concatenated reference audio (regenerable from reference_paths + source audio)
+ss_zyz/experiments/p1/provenance/references_concat/
+# P2 generated chunk audio and assembled WAVs (keep metadata JSONs, manifests, scripts)
+ss_zyz/experiments/p2/generation/
+ss_zyz/experiments/p2/assembly/**/*.wav
+# OpenCode continuation data
+.omo/
+ss_zyz/eval/*
+
+
+# zyz_mac ignore file
+hca_zyz/docs/PAPER_DS.md
+hca_zyz/docs/PAPER_GPT.md
+hca_zyz/docs/PAPER_KIMI.md
+hca_zyz/docs/Phase1_next_DS.md
+hca_zyz/docs/Phase1_next_kimi.md
+/research/
+scholar_drift.csv
+scholar_grl.csv
+scholar_vae.csv
+ss_zyz/review/*
+
+# speaker LoRA generated media (real path vn_zyz/speaker_lora; lora_zyz is a symlink)
+lora_zyz/eval/*/
+!lora_zyz/eval/*.py
+lora_zyz/manifests/
+lora_zyz/processed_audio/
+lora_zyz/references/**/*.wav
+!lora_zyz/references/**/enrollment.json
+lora_zyz/baseline/audio/
+lora_zyz/baseline/meta/
+lora_zyz/baseline/metrics/
+lora_zyz/baseline/*_step_*/
+lora_zyz/baseline/screening/
+lora_zyz/baseline_*/audio/
+lora_zyz/baseline_*/metrics/
+lora_zyz/baseline_*/meta/
+lora_zyz/baseline_*/screening/
+lora_zyz/baseline_*/reports/*.log
+lora_zyz/baseline_*/reports/*_input.jsonl
+lora_zyz/outputs/
+lora_zyz/reports/asr_audit/*.jsonl
+lora_zyz/listening_test_ming_control_step100/audio/*
+vn_zyz/speaker_lora/eval/*/
+!vn_zyz/speaker_lora/eval/*.py
+vn_zyz/speaker_lora/manifests/
+vn_zyz/speaker_lora/processed_audio/
+vn_zyz/speaker_lora/references/**/*.wav
+!vn_zyz/speaker_lora/references/**/enrollment.json
+vn_zyz/speaker_lora/baseline/audio/
+vn_zyz/speaker_lora/baseline/meta/
+vn_zyz/speaker_lora/baseline/metrics/
+vn_zyz/speaker_lora/baseline/*_step_*/
+vn_zyz/speaker_lora/baseline/screening/
+vn_zyz/speaker_lora/baseline_*/audio/
+vn_zyz/speaker_lora/baseline_*/metrics/
+vn_zyz/speaker_lora/baseline_*/meta/
+vn_zyz/speaker_lora/baseline_*/screening/
+vn_zyz/speaker_lora/baseline_*/reports/*.log
+vn_zyz/speaker_lora/baseline_*/reports/*_input.jsonl
+vn_zyz/speaker_lora/outputs/
+vn_zyz/speaker_lora/reports/asr_audit/*.jsonl
+vn_zyz/speaker_lora/listening_test_ming_control_step100/audio/*
+
+# MOS eval generated audio
+0727wavs/
+# Archived ss_zyz experiment outputs: preserve source/docs, not large regenerated artifacts.
+ss_zyz/archive/**/checkpoints/
+ss_zyz/archive/**/results/
+ss_zyz/archive/**/metrics/
+ss_zyz/archive/**/audio/
+ss_zyz/archive/**/generation/
+ss_zyz/archive/**/*.pt
+ss_zyz/archive/**/*.safetensors
+ss_zyz/archive/**/*.wav
+ss_zyz/archive/**/*.flac
+ss_zyz/archive/**/*.npz
+ss_zyz/experiments/p2/assembly/**/*.wav
+ss_zyz/experiments/p3/generation/**/*.wav
+
+# P4 large regenerated artifacts (keep provenance/metrics/reports)
+ss_zyz/experiments/p4/generation/
+ss_zyz/experiments/p4/states/
+ss_zyz/experiments/p4/checkpoints/
+ss_zyz/experiments/p4/logs/
+ss_zyz/experiments/p4/**/*.wav
+ss_zyz/experiments/p4/**/*.pt
+ss_zyz/experiments/p4/**/*.safetensors
+ss_zyz/experiments/p4/**/*.flac
+
+scratch/
+# Stage 2 run artifacts: keep only reports, configs, and scripts
+*.parquet
+vn_zyz/stage2/runs/**
+!vn_zyz/stage2/runs/**/
+!vn_zyz/stage2/runs/**/*.md
+!vn_zyz/stage2/runs/**/*.yaml
+!vn_zyz/stage2/runs/**/*.sh
+vn_zyz/stage2/**/*.wav
+vn_zyz/stage2/**/*.csv
+vn_zyz/stage2/**/*.jsonl
+vn_zyz/stage2/**/*_shard*.json
+vn_zyz/stage2/**/*_shard*.jsonl
+vn_zyz/stage2/smoke_generate.py
+vn_zyz/freeze/custom_voices/*.safetensors
+vn_zyz/freeze/custom_voices/candidates/*.wav
+
+# fm_zyz few-step / μ-align run artifacts (keep reports + scripts + compact eval summaries)
+fm_zyz/**/*.wav
+fm_zyz/**/*.jsonl
+fm_zyz/**/*_shard*.json
+fm_zyz/**/generation_shard*.json
+fm_zyz/**/generation_log*.jsonl
+fm_zyz/**/*.pt
+fm_zyz/**/*.safetensors
+!fm_zyz/experiments/exp_mu_align/student_lora_mu_align/final/lora_config.json
+
+
+cef_zyz/eval/voxpopuli_spk_review_2026-08-05/*
+cef_zyz/eval/d2dpv_spk_review_2026-08-06/*
+cef_zyz/eval/benchmark_spotcheck_v1/*
+cef_zyz/eval/review_yodas_cluster_v1/*
+cef_zyz/eval/spotcheck_v1/*
+!cef_zyz/eval/spotcheck_v1/labels_consensus.csv
+!cef_zyz/eval/spotcheck_v1/annotation_cross_validation.csv
+!cef_zyz/eval/spotcheck_v1/annotations_data/
+!cef_zyz/eval/spotcheck_v1/annotations_data/**
+
+# CEF data manifests: large/regenerable raw manifests stay on disk only.
+# Repo keeps audits/configs/scripts + the small pre-registered JSONs below.
+cef_zyz/data/manifests/*
+!cef_zyz/data/manifests/b1_test_speakers_v1.json
+!cef_zyz/data/manifests/d0_dev_folds_v1.json
+!cef_zyz/data/manifests/d1_train_split_v1.json
+!cef_zyz/data/manifests/d2dpv_targets_v1.json
+!cef_zyz/data/manifests/d2id_split_v1.json
+# CNS Phase-1 paper freeze mirrors (compact JSON only; large jsonl stay server-side unless force-added)
+!cef_zyz/data/manifests/cns_*.json
+
+# CNS bulky regenerable artifacts (wavs / raw shards / smoke ckpts)
+cef_zyz/results/cns/phase1/prompts/
+cef_zyz/results/cns/phase1/prompts_aug/
+cef_zyz/results/cns/phase1/base_eval/
+cef_zyz/results/cns/phase1/en_syn_x_prompts/
+cef_zyz/results/cns/phase1/g0/
+cef_zyz/results/cns/phase1/qwen_asr/
+cef_zyz/results/cns/phase1/retry/
+cef_zyz/results/cns/phase1/logs/
+cef_zyz/results/cns/phase1/hard_lid/
+cef_zyz/results/cns/checkpoints/
+cef_zyz/results/cns/gop_paired_pref_v1/wavs/
+cef_zyz/results/cns/gop_paired_pref_v1/release_staging/*.tar.gz
+cef_zyz/results/cns/phase1/freeze/*.log
+cef_zyz/results/cns/phase1/freeze/*.per_side.jsonl
+cef_zyz/results/cns/phase1/freeze/*.pre_aug_pool.json
+
+# CNS Phase-2 bulky regenerable artifacts (keep compact selection / health / GOP summaries)
+cef_zyz/results/cns/phase2/logs/
+cef_zyz/results/cns/phase2/eval/*/scores*/per_sample*.jsonl
+cef_zyz/results/cns/phase2/eval/*/scores*/gop_cross_v1.jsonl
+cef_zyz/results/cns/phase2/*_queue_state.json
+cef_zyz/results/cns/phase2/guidance_*/cleaned_refs/
+cef_zyz/results/cns/phase2/guidance_stage0/scores_lid_wer_sim/
+cef_zyz/results/cns/phase2/guidance_*/by_config/*/scores_lid/.bak_before_campp_en/
+cef_zyz/results/cns/phase2/guidance_*/rescore_logs/
+cef_zyz/results/cns/phase2/guidance_terminal_test/cascade_tts_vc/
+cef_zyz/results/cns/phase2/guidance_terminal_test/cascade_tts_vc_backup_single_seed/
+cef_zyz/results/cns/phase2/guidance_*/**/*.shard*.jsonl
+cef_zyz/results/cns/phase2/**/wavs
+cef_zyz/results/cns/phase2/**/tts_wavs
+cef_zyz/results/cns/phase2/**/cleaned_refs
+
+
+# CEF large results: per-sample scores, manifests, wavs, and logs stay on disk only.
+# Compact canonical audits, summaries, and reports are versioned.
+cef_zyz/results/p0_baseline/*/scores/*.jsonl
+cef_zyz/results/p0_baseline/*/scores_norm/*.jsonl
+cef_zyz/results/p0_baseline/*/manifests/*.jsonl
+cef_zyz/results/p0_baseline/*/wavs/
+cef_zyz/results/p0_baseline/r0_base_v1_broken_ref_evidence/
+cef_zyz/results/p0_baseline/logs/
+cef_zyz/results/p2_0/*/wavs/
+cef_zyz/results/p2_0/*/manifests/
+cef_zyz/results/p2_0/*/scores/
+cef_zyz/results/p2_0/**/*.jsonl
+cef_zyz/results/p2_0/*.jsonl
+cef_zyz/results/p2_0/checkpoints/
+cef_zyz/results/p3/**/*.jsonl
+cef_zyz/results/cvrd/checkpoints/
+cef_zyz/results/cvrd/cvrd_pilot_*/
+cef_zyz/results/cvrd/cvrd_sft_*/
+cef_zyz/results/cvrd/cvrd_swap_base_v1/
+cef_zyz/results/cvrd/logs/
+cef_zyz/results/cvrd/teacher_generation_pilot_v1/
+cef_zyz/results/cvrd/teacher_generation_final_v1/
+cef_zyz/results/cvrd/teacher_filter/final_v1_s*/
+cef_zyz/results/p0_baseline/cvrd_teacher_filter_final_v1_s*/
+
+# CEF one-off stats/audit scripts (kept on disk only; untracked by fd2c307/425316e,
+# repo keeps pipeline/audit-framework scripts and their audit JSONs only)
+cef_zyz/scripts/data/d0_yodas_asv_pairs.py
+cef_zyz/scripts/data/d0_yodas_cluster_asv.py
+cef_zyz/scripts/data/d0_yodas_cluster_review_pack.py
+cef_zyz/scripts/data/d1_duration_audit.py
+cef_zyz/scripts/data/d1_emilia_fr_audit.py
+cef_zyz/scripts/data/d1_emilia_make_manifest.py
+cef_zyz/scripts/data/d1_emilia_quality_sample.py
+cef_zyz/scripts/data/d1_emilia_session_audit.py
+cef_zyz/scripts/data/d1_emilia_speaker_criteria.py
+cef_zyz/scripts/data/d1_emilia_speaker_selection.py
+cef_zyz/scripts/data/d1_sftdata_audit.py
+cef_zyz/scripts/data/d1_sftdata_leak_check.py
+cef_zyz/scripts/data/d1_sftdata_make_split.py
+cef_zyz/scripts/data/d1_sftdata_quality_audit.py
+cef_zyz/scripts/data/make_speaker_splits.py
+
+# vae_zyz run artifacts (wavs, latents, views). Keep compact manifests/reports.
+vae_zyz/results/
+vae_zyz/data/views/
+vae_zyz/data/work/
+vae_zyz/**/*.pt
+vae_zyz/**/*.npy
+vae_zyz/**/*.npz
+!vae_zyz/data/manifests/*.jsonl
+!vae_zyz/data/manifests/*.json
+vae_zyz/data/manifests/p0_c0_scale4000_index*.jsonl
+
+# chat_zyz P0b-lite runtime artifacts (manifests, audio shards, checkpoints, logs)
+chat_zyz/data/
+chat_zyz/checkpoints/
+chat_zyz/logs/
+chat_zyz/huamn_eval/**/server.py
+chat_zyz/huamn_eval/**/static/
+chat_zyz/huamn_eval/**/scores_*.csv
+
+
+# Runtime PID / process files
+*.pid
+*.pids
+
+# Shell nohup output
+*.nohup
+
+# Per-run generation logs (regenerable)
+gen_log.jsonl
+
+# vn_zyz latency-decomposition experiment (one-off run artifacts + scratch script)
+vn_zyz/stage2/runs/latency_decomp_conc4/
+vn_zyz/stage2/ttft_breakdown_test_conc4.py
+
+# CVRD pre-aggregation raw data stay server-side (hashes frozen in cvrd_data_freeze_v1.json;
+# only aggregated summaries, verdicts, configs and docs are versioned).
+cef_zyz/results/cvrd/speaker_inventory_*.json
+cef_zyz/results/cvrd/speaker_allocation_*.json
+cef_zyz/results/cvrd/reference_duration_audit_*.json
+cef_zyz/results/cvrd/cvrd_shared_text_pool_*.json
+cef_zyz/results/cvrd/smoke_manifest_*.jsonl
+cef_zyz/results/cvrd/smoke_negative_schedule_*.json
+cef_zyz/results/cvrd/smoke_reference_selection_*.json
+cef_zyz/results/cvrd/smoke_health_audit_*.json
+cef_zyz/results/cvrd/canary_preflight_*.json
+cef_zyz/results/cvrd/teacher_candidates_*.jsonl
+cef_zyz/results/cvrd/cvrd_teacher_candidates_*.jsonl
+cef_zyz/results/cvrd/teacher_filter/**/scores.jsonl
+cef_zyz/results/cvrd/teacher_generation_*/progress_shard*.jsonl
+cef_zyz/results/p0_baseline/cvrd_teacher_filter_*/
+
+# dots.tts intermediate shards and raw feature caches (kept locally; only canonical audits versioned)
+hca_zyz/results/dots_tts/**/features_worker*.npz
+hca_zyz/results/dots_tts/**/gpu*
+hca_zyz/dots_tts/verify_determinism.py
+hca_zyz/dots_tts/results/
+
+
+# CNS stress-b2 queue lock (flock guard, not content)
+cef_zyz/results/cns/phase2/.stress_b2_queue.lock
+
+# Teamwork runtime artifacts
+.agents/
+ORIGINAL_REQUEST.md
+tmp/
+
+# Release-specific: experiment outputs & model caches
+runs/
+.cache/
+*.wav
+*.jsonl
+!docs/**/*.jsonl
