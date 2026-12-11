@@ -2,7 +2,9 @@
 
 Official code release for the paper:
 
-> **Dual-Reference Counterfactual Guidance with a Synthetic Native Anchor for Accent Control in Zero-Shot Cross-Lingual TTS** (ICASSP 2027 submission, Paper 4444)
+> **Closed-Loop Dual-Reference Guidance for Accent Control in Cross-Lingual Voice Cloning**
+> Yuanzhong Zheng, Wei Huang, Ming Ma, Kailun Jin, Youhai Jiang
+> **[arXiv:2610.29351](https://arxiv.org/abs/2610.29351)** (ICASSP 2027 submission, Paper 4444)
 
 Zero-shot cross-lingual voice cloning leaks the reference speaker's foreign accent into
 the target language. This repository implements a **training-free, inference-time**
@@ -142,12 +144,11 @@ and the mapping to paper sections in [docs/METHOD.md](docs/METHOD.md).
 ## Citation
 
 ```bibtex
-@inproceedings{zheng2027dualreference,
-  title={Dual-Reference Counterfactual Guidance with a Synthetic Native Anchor
-         for Accent Control in Zero-Shot Cross-Lingual TTS},
-  author={Zheng, Yuanzhong},
-  booktitle={ICASSP 2027},
-  year={2027}
+@article{zheng2026closedloop,
+  title={Closed-Loop Dual-Reference Guidance for Accent Control in Cross-Lingual Voice Cloning},
+  author={Zheng, Yuanzhong and Huang, Wei and Ma, Ming and Jin, Kailun and Jiang, Youhai},
+  journal={arXiv preprint arXiv:2610.29351},
+  year={2026}
 }
 ```
 
